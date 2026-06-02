@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate Lab Report"
+  short_description: "Generate Word or PDF lab reports from a user-provided template."
+  default_prompt: "Use $generate-lab-report to create a lab report from my template and experiment topic."
